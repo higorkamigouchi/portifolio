@@ -1,0 +1,190 @@
+/* Importando fontes */
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital@0;1&display=swap');
+
+:root {
+    --cor-primaria:black;
+    --cor-secundaria: #f51804;
+    --cor-terciaria: #751502;
+    --cor-quaternaria: #6f1b0a;
+    --cor-quintenaria: white;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: white;
+    color: black;  
+}
+header.topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(90deg, #f51804, #751502);
+    padding: 24px 40px;
+    border-bottom: 30px solid #6f1b0a;
+}
+.topo-centro {
+    text-align: center;
+    flex: 1;
+}
+.botoes {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+.logo-topo {
+    width: 110px;
+    border-radius: 50%;
+}
+.titulo-topo {
+    font-family: "Krona One", sans-serif;
+    font-size: 1.4rem;
+    color: white;
+}
+.subtitulo-topo {
+    font-family: "Krona One", sans-serif;
+    font-size: 1rem;
+    color: white;
+    margin-top: 6px;
+}
+.home-topo {
+    font-family: "Krona One", sans-serif;
+    font-size: 0.94rem;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    align-items: flex-end;
+    margin-top: 8px;
+    text-decoration: none;
+}
+.menu-topo {
+    font-family: "Krona One", sans-serif;
+    font-size: 0.94rem;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    align-items: flex-end;
+    text-decoration: none;
+}
+.pedidos-topo {
+    font-family: "Krona One", sans-serif;
+    font-size: 0.94rem;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    align-items: flex-end;
+    text-decoration: none;
+}
+.home-topo:hover {
+    transform: scale(1.05);
+}
+.menu-topo:hover {
+    transform: scale(1.05);
+}
+.pedidos-topo:hover {
+    transform: scale(1.05);
+}
+.instagram {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    align-items: center;
+    width: 200px;
+    height: 50px;
+    background-color: #f51804;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 1.12rem;
+    transition: background-color 0.3s, transform 0.3s;
+}
+.instagram:hover {
+    background-color: #6f1b0a;
+    transform: scale(1.05);
+}
+.rodape {
+    padding: 24px;
+    color: white;
+    background-color: #6f1b0a;
+    text-align: center;
+    font-family: "Krona One", sans-serif;
+    font-size: 0.94rem;
+}
+.foto-menu {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 200px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.botoes-topo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin-right: 40px;
+}
+.botoes-topo a {
+    width: 90px;     
+    text-align: left;
+}
+.menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+.item {
+    width: 250px;
+    text-align: center;
+}
+.item img {
+    width: 100%;
+    border-radius: 10px;
+}
+.preco {
+    font-family: "roboto", sans-serif;
+    font-size: 1rem;
+    color: #1fb76c;
+}
+@media (max-width: 768px) {
+    header.topo {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .botoes-topo {
+        justify-content: center;
+    }
+
+    .logo-topo {
+        width: 90px;
+    }
+}
+/* Animação do título */
+.titulo-topo {
+    animation: slideFade 1.2s ease forwards;
+}
+
+.subtitulo-topo {
+    animation: slideFade 1.2s ease forwards;
+    animation-delay: 0.3s;
+}
+
+@keyframes slideFade {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
